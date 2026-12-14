@@ -1,0 +1,50 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:8a99e2eaa999453a93064f9ac0f16d1245619a27c6c04726492f0f2624e94fe9",
+      "effects": [
+        "read"
+      ],
+      "id": "uri-twin-core",
+      "repository": "https://github.com/uri-twin/uri-twin-core.git",
+      "source_id": "TWIN_REPOSITORIES",
+      "source_kind": "soa-service",
+      "source_path": "catalog.v1.json",
+      "uri": "soa-service://uri-twin-core"
+    },
+    {
+      "content_sha256": "sha256:8a99e2eaa999453a93064f9ac0f16d1245619a27c6c04726492f0f2624e94fe9",
+      "effects": [
+        "read"
+      ],
+      "id": "uri-twin-forge",
+      "repository": "https://github.com/uri-twin/uri-twin-forge.git",
+      "source_id": "TWIN_REPOSITORIES",
+      "source_kind": "soa-service",
+      "source_path": "catalog.v1.json",
+      "uri": "soa-service://uri-twin-forge"
+    },
+    {
+      "content_sha256": "sha256:8a99e2eaa999453a93064f9ac0f16d1245619a27c6c04726492f0f2624e94fe9",
+      "effects": [
+        "read"
+      ],
+      "id": "uri-twin-plesk",
+      "repository": "https://github.com/uri-twin/uri-twin-plesk.git",
+      "source_id": "TWIN_REPOSITORIES",
+      "source_kind": "soa-service",
+      "source_path": "catalog.v1.json",
+      "uri": "soa-service://uri-twin-plesk"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "URI_TWIN_CATALOG_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "catalog.registry.policy",
+  "spec_sha256": "sha256:5053b75d0d857e093d2a33704ead9545dc9d57e1aaf7afefd6c1600c9eb6513b",
+  "target_schema": "wellmanifest.scope/service-catalog/v1",
+  "ttl": null
+}
