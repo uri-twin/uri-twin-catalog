@@ -1,0 +1,5 @@
+# wellmanifest.registry/toon@1 projection=URI_TWIN_CATALOG_V1 schema=wellmanifest.scope/service-catalog/v1
+entries[3]{id,uri,source_kind,effects}:
+  uri-twin-core,soa-service://uri-twin-core,soa-service,read
+  uri-twin-forge,soa-service://uri-twin-forge,soa-service,read
+  uri-twin-plesk,soa-service://uri-twin-plesk,soa-service,read

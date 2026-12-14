@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:0e77d45d994cd9ea11ecb852d1beb5c9f869815b00eb1fa9db4c73e727d24f8d",
+  "entryCount": 3,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:3135a87a662da2cf080ef57c6ebf098e6c2fe05cc2aed947eec1bac056338436",
+      "format": "toon@1",
+      "path": "generated/uri-twin-catalog.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "URI_TWIN_CATALOG_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:273ca2c26a6711fef9cc3ff1d0f5139e1fe00eb87b9fffc64c29ff1593a5abab",
+  "source": "catalog.registry.policy",
+  "specSha256": "sha256:5053b75d0d857e093d2a33704ead9545dc9d57e1aaf7afefd6c1600c9eb6513b",
+  "target": "generated/uri-twin-catalog.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.scope/service-catalog/v1"
+}
